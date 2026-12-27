@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ghana Application Portal</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>Ghana Application Portal</h1>
+    <p>Independent application submission and review portal</p>
+  </div>
+</header>
+<main class="wrap">
+  <section class="panel">
+    <h2>Submit an application</h2>
+    <p class="notice">This is an independent application portal, not an official MTN website and not a guarantee of a loan or approval.</p>
+    <form id="application-form">
+      <label>Full name <input name="fullName" required minlength="2" autocomplete="name"></label>
+      <label>Phone number <input name="phone" required autocomplete="tel" placeholder="+233..."></label>
+      <label>Requested amount (GHS) <input name="amount" type="number" min="50" max="50000" required></label>
+      <label>Purpose (optional) <textarea name="purpose" rows="3"></textarea></label>
+      <label class="check"><input name="consent" type="checkbox" required> I agree that my information may be used to review this application. I have read the privacy notice.</label>
+      <button type="submit">Submit application</button>
+      <p id="form-message" role="status"></p>
+    </form>
+  </section>
+</main>
+<footer class="wrap">
+  <p>Before operating, identify the responsible lender, publish a complete privacy notice, and confirm all required Ghanaian licences and data-protection obligations.</p>
+</footer>
+<script src="/app.js"></script>
+</body>
+</html>
